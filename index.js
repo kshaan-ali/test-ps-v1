@@ -1,1 +1,2 @@
-console.lg('hello world');
+console.log('hello world');
+console.lg("wrong")
