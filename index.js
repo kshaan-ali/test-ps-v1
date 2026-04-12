@@ -1,2 +1,2 @@
-console.log('hello world');
+console.g('hello world');
 
