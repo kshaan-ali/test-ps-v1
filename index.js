@@ -1,1 +1,1 @@
-console.log('hello world');
+console.loog('hello world');
